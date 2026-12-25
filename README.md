@@ -4,6 +4,8 @@
 [![license](https://img.shields.io/badge/license-MIT-blue)](./LICENSE)
 [![Glama](https://glama.ai/mcp/servers/stcmain/whats-running-mcp/badge)](https://glama.ai/mcp/servers/stcmain/whats-running-mcp)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-stcmain-whats-running-mcp-1cca4863/badge.svg)](https://www.tensorblock.co/mcp/servers/github-stcmain-whats-running-mcp-1cca4863)
+
 **Ground truth for agent fleets.** An MCP server that tells your AI agent what is *actually* running on the machine — live agent sessions, listening TCP ports, loaded daemons, system load — read straight from the OS (`ps` / `lsof` / `launchctl` / `df`), never from docs, transcripts, or memory files.
 
 ## Why
